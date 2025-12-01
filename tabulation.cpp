@@ -18,12 +18,6 @@ void tabulation::button1_Clicked(QString str)
     strCalc = "";
     while (it <= fin)
     {
-        // Проверяем, чтобы tan(x) и cot(x) были определены и результат под корнем >= 0
-        // tan(x) = sin(x) / cos(x), cot(x) = cos(x) / sin(x)
-        // => cot(x) * tan(x) = 1, если sin(x) != 0 и cos(x) != 0
-        // Но при этом могут быть случаи, где tan или cot не определены (x = Pi/2 + n*Pi и т.д.)
-        // Проверим на близость к асимптотам
-
         bool isValid = true;
         double tanX = 0, cotX = 0;
 

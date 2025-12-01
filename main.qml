@@ -15,18 +15,21 @@ Window {
     x:10
     y:10
     text: qsTr("Начальное значение")
+    color: "black"
     }
     Label {
     id: label_2
     x:10
     y:50
     text: qsTr("Шаг табулирования")
+    color: "black"
     }
     Label {
     id: label_3
     x:10
     y:90
     text: qsTr("Конечное значение")
+    color: "black"
     }
     TextField {
     id: textBox1
